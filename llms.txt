@@ -1,0 +1,22 @@
+# WorkDeutsch
+
+> WorkDeutsch (workdeutsch.de) teaches the German people need at work, by profession: vocabulary, reading texts, dialogues and exercises for 41 professions, from nursing to construction. It is an app for iPhone and Android; this website shows samples of the content and a free level test.
+
+- For: people who work or want to work in Germany
+- Content language: German. App landing pages and blog articles also in other languages
+- Free: the first reading texts, the first dialogue and a set of vocabulary cards per profession
+- Level test per profession: 15 questions, no sign-up
+- Account: none needed
+- Premium unlocks all content, bought in the app; the price is shown there
+
+## Start
+
+- [Home and all professions](https://workdeutsch.de/)
+- [German for elderly care](https://workdeutsch.de/deutsch-fuer/altenpflege)
+- [Level test, nursing](https://workdeutsch.de/test/pflegefachkraft)
+- [Blog, English](https://workdeutsch.de/blog/en)
+
+## Get the app
+
+- [App Store](https://apps.apple.com/app/id6760316267)
+- [Google Play](https://play.google.com/store/apps/details?id=com.dilara.dev.beruf.deutsch.app)
